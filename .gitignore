@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# whatsapp session
+.wwebjs_auth/
+.wwebjs_cache/
+
+# logs
+logs/
+CHANGELOG.md
+CLAUDE.md
+AGENTS.md
+.vscode
